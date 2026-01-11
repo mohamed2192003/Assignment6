@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const { addCategoryColumn, dropCategoryColumn, alterNullity, addProducts, updateProductPrice,deleteProducts, getHighStockProducts, productNameDate} = require('./product.service.js');
+router.put('/add-category-column', addCategoryColumn);
+router.put('/drop-category-column', dropCategoryColumn);
+router.put('/alter-nullity', alterNullity);
+router.post('/add-product', addProducts);
+router.patch('/update-product', updateProductPrice);
+router.delete('/delete-product', deleteProducts);
+router.get('/high-stock-products', getHighStockProducts);
+router.get('/product-name-date', productNameDate);
+module.exports = router;
